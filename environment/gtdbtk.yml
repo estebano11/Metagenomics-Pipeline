@@ -1,0 +1,5 @@
+name: gtdbtk-env
+channels:
+  - bioconda
+dependencies:
+  - gtdbtk

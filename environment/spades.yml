@@ -1,0 +1,6 @@
+name: spades-env
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - spades

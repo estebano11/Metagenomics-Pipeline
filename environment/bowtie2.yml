@@ -1,0 +1,7 @@
+name: bowtie2-env
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - bowtie2
+  - samtools

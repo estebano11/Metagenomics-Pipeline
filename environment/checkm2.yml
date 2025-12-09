@@ -1,0 +1,5 @@
+name: checkm2-env
+channels:
+  - bioconda
+dependencies:
+  - checkm2

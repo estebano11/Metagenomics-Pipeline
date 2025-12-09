@@ -1,0 +1,5 @@
+name: drep-env
+channels:
+  - bioconda
+dependencies:
+  - drep

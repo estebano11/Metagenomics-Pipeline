@@ -1,0 +1,7 @@
+name: metabat2-env
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - metabat2
+  - jgi-summarize-bam-contig-depths
